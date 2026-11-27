@@ -7,12 +7,12 @@
 			title: 'Programma 2627'
 		},
 		{
-			href: '/static-web/look-and-feel',
-			title: 'Sprint 4'
+			href: '/static-web/fix-the-flow',
+			title: 'Sprint 5'
 		},
 		{
-			href: '/workflow-tooling-frameworks/choices-choices',
-			title: 'Sprint 16'
+			href: '/workflow-tooling-frameworks/user-needs',
+			title: 'Sprint 17'
 		},
 	]
 
